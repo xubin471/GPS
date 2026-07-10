@@ -110,7 +110,7 @@ scipy==1.16.0
 
 <font style="color:rgb(31, 35, 40);">The training and inference commands for each task are listed in the table below:</font>
 
-| | **Task ** | **<font style="color:rgb(31, 35, 40);">Training Command</font>** | **<font style="color:rgb(31, 35, 40);">Inference Command</font>** |
+| | **Task** | **<font style="color:rgb(31, 35, 40);">Training Command</font>** | **<font style="color:rgb(31, 35, 40);">Inference Command</font>** |
 | --- | --- | --- | --- |
 | 1.  | CT-> MR | ./scripts/train_on_ABDOMEN_CT.sh | ./scripts/test_ABDOMEN_CT2MR.sh |
 | 2.  | MR->CT | ./scripts/train_on_ABDOMEN_MR.sh | ./scripts/test_ABDOMEN_MR2CT.sh |
