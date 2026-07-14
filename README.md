@@ -78,7 +78,7 @@ scipy==1.16.0
 
 
 1. <font style="color:rgb(31, 35, 40);">Download the </font>[resnet50-coco](https://download.pytorch.org/models/resnet101-63fe2227.pth) <font style="color:rgb(31, 35, 40);">weights in our pre-trained model.</font>
-2. <font style="color:rgb(31, 35, 40);">Create a </font>checkpoint <font style="color:rgb(31, 35, 40);">directory and place the downloaded model inside it. The directory structure should look like this:</font>
+2. <font style="color:rgb(31, 35, 40);">Create a </font> `checkpoint` <font style="color:rgb(31, 35, 40);">directory and place the downloaded model inside it. The directory structure should look like this:</font>
 
 ```python
 \checkpoint
