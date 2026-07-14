@@ -136,8 +136,8 @@ def main(_run, _config, _log):
                     query_pred_s = []
                     for i in range(query_image_s.shape[0]):
                         cur_id += 1
-                        _pred_s= model.to_test([support_image_s][0][0],  query_image_s[[i]], support_fg_mask_s[0],query_label[:,cur_id-1,:,:])  # 3 x 3 x H x W
-                        # _pred_s= model.to_test([support_image_s][0][0],  query_image_s[[i]], support_fg_mask_s[0])  # 3 x 3 x H x W
+                        # _pred_s= model.to_test([support_image_s][0][0],  query_image_s[[i]], support_fg_mask_s[0],query_label[:,cur_id-1,:,:])  # 3 x 3 x H x W
+                        _pred_s= model.to_test([support_image_s][0][0],  query_image_s[[i]], support_fg_mask_s[0])  # 3 x 3 x H x W
                         query_pred_s.append(_pred_s)
 
                     query_pred_s = torch.cat(query_pred_s, dim=0)  # [9, 3, 256, 256]  [9, 3, 256, 256]
@@ -153,12 +153,12 @@ def main(_run, _config, _log):
                 _log.info(f'Dice score: {scores.patient_dice[-1].item()}')
 
                 # Save predictions.
-                os.makedirs("GPS", exist_ok=True)
-                file_name = os.path.join(f'GPS',
-                                         f'prediction_{query_id}_{label_name}.nii.gz')
-                itk_pred = sitk.GetImageFromArray(query_pred)
-                sitk.WriteImage(itk_pred, file_name, True)
-                _log.info(f'{query_id} has been saved. ')
+                # os.makedirs("GPS", exist_ok=True)
+                # file_name = os.path.join(f'GPS',
+                #                          f'prediction_{query_id}_{label_name}.nii.gz')
+                # itk_pred = sitk.GetImageFromArray(query_pred)
+                # sitk.WriteImage(itk_pred, file_name, True)
+                # _log.info(f'{query_id} has been saved. ')
 
             # Log class-wise results
             class_dice[label_name] = torch.tensor(scores.patient_dice).mean().item()
