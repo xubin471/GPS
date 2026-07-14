@@ -48,7 +48,7 @@ scipy==1.16.0
 + <font style="color:rgb(31, 35, 40);">Prostate UCLH and NCI</font>：[Cross-institution Male Pelvic Structures](https://zenodo.org/records/7013610)
 2. <font style="color:rgb(31, 35, 40);">Data Pre-processing:</font>
 + <font style="color:rgb(31, 35, 40);">Pre-processing is performed according to </font>[<font style="color:rgb(9, 105, 218);">Ouyang et al.</font>](https://github.com/cheng-01037/Self-supervised-Fewshot-Medical-Image-Segmentation/tree/2f2a22b74890cb9ad5e56ac234ea02b9f1c7a535)<font style="color:rgb(31, 35, 40);"> and we follow the procedure on their GitHub repository.</font>
-3. <font style="color:rgb(31, 35, 40);">Directory Structure: The final data should be stored in the ./data directory. The structure is as follows:</font>
+3. <font style="color:rgb(31, 35, 40);">Directory Structure: The final data should be stored in the `./data` directory. The structure is as follows:</font>
 
 ```python
 ./data
