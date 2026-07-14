@@ -69,7 +69,7 @@ scipy==1.16.0
 <font style="color:rgb(31, 35, 40);"></font>
 
 ### <font style="color:rgb(31, 35, 40);">Download ResNet Pre-trained Weights</font>
-| Backbone | Link |
+| Weights | Link |
 | --- | --- |
 | resnet50-imagenet | [https://download.pytorch.org/models/resnet50-19c8e357.pth](https://download.pytorch.org/models/resnet50-19c8e357.pth) |
 | resnet50-coco | [https://download.pytorch.org/models/deeplabv3_resnet50_coco-cd0a2569.pth](https://download.pytorch.org/models/deeplabv3_resnet50_coco-cd0a2569.pth) |
