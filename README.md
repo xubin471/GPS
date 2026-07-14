@@ -84,6 +84,7 @@ scipy==1.16.0
 └── deeplabv3_resnet50_coco-cd0a2569.pth
 ```
 
+### Training and Inference.
 <font style="color:rgb(31, 35, 40);">Taking CT->MR as an example:</font>
 
 Training：
