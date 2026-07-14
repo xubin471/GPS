@@ -108,7 +108,7 @@ Inference：
 ./scripts/test_ABDOMEN_CT2MR.sh
 ```
 [Optional]:
-You can also use our pre-trained GPS weights (trained on Abd-CT,) in the following link:
+You can also use our pre-trained GPS weights (trained on Abd-CT,Abd-MR,Cardiac-LGE, Cardiac-bssFP, Prostate-NCI, and Prostate UCLH) in the following link:
 [pre-trained weights](https://drive.google.com/drive/folders/1TyjeYtZxkX5RTEiUAqjul6A-cvWEuxtT?usp=sharing) of GPS.
 
 
