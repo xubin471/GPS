@@ -84,36 +84,6 @@ scipy==1.16.0
 └── deeplabv3_resnet50_coco-cd0a2569.pth
 ```
 
-### 🔥<font style="color:rgb(31, 35, 40);">Training and Inference</font>
-有8个训练任务，分别是:
-
-1. Abdomen CT (train)-> MR(inference)
-2. Abdomen MR (train)-> CT(inference)
-3. Cardiac LGE(train) -> bSSFP(infernce)
-4. Cardiac bSSFP (train) -> LGE(inference)
-5. Prostate NCI (train) -> UCLH(inference)
-6. Prostate UCLH (train) -> NCI (inference)
-7. Abdomen CT (train) -> ISIC2018 (inference)
-8. Abdomen CT (train) -> Chest-X-Ray (inference)
-
-
-
-<font style="color:rgb(31, 35, 40);">The training and inference commands for each task are listed in the table below:</font>
-
-| | **Task** | **<font style="color:rgb(31, 35, 40);">Training Command</font>** | **<font style="color:rgb(31, 35, 40);">Inference Command</font>** |
-| --- | --- | --- | --- |
-| 1.  | CT-> MR | ./scripts/train_on_ABDOMEN_CT.sh | ./scripts/test_ABDOMEN_CT2MR.sh |
-| 2.  | MR->CT | ./scripts/train_on_ABDOMEN_MR.sh | ./scripts/test_ABDOMEN_MR2CT.sh |
-| 3.  | LGE -> bSSFP | ./scripts/train_on_Cardiac_LGE.sh | ./scripts/test_Cardiac_LGE2bssFP.sh |
-| 4.  | bSSFP -> LGE | ./scripts/train_on_Cardiac_bSSFP.sh | ./scripts/test_Cardiac_bssFP2LGE.sh |
-| 5.  | NCI -> UCLH | ./scripts/train_on_Prostate_NCI.sh | ./scripts/test_Prostate_NCI2UCLH.sh |
-| 6.  | UCLH -> NCI | ./scripts/train_on_Prostate_UCLH.sh | ./scripts/test_Prostate_UCLH2NCI.sh |
-| 7.  | CT -> Chest-X-Ray | the same as 'CT -> MR' | ./scripts/test_ABDOMEN_CT_Chest.sh |
-| 8.  | CT -> ISIC | the same as 'CT -> MR' | ./scripts/test_ABDOMEN_CT_2_ISIC.sh |
-
-
-
-
 <font style="color:rgb(31, 35, 40);">Taking CT->MR as an example:</font>
 
 Training：
