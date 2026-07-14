@@ -6,17 +6,18 @@ Few-shot medical image segmentation (FSMIS) aims to generalize to novel classes 
 
 
 
+<!--
 ## 💡Motivation
 <!-- 这是一张图片，ocr 内容为： -->
 ![](https://cdn.nlark.com/yuque/0/2026/png/35053082/1783408198456-a0916c76-a51d-4fb2-b808-0e988c9af13c.png)
 
 We observe that even in cross-domain scenarios (e.g., CT to MRI) involving unseen classes, there exists strong anatomical consistency between the support and query sets. Specifically, both the geometric topology of the target organ and the distribution of its surrounding background remain highly stable across domains. This key observation motivates us to leverage these ``cross-domain invariants" as anatomical anchors, guiding the model to transcend volatile texture biases and instead capture intrinsic, domain-agnostic representations.
-
+-->
 
 
 ## 🪄Framework of our GPS
 <!-- 这是一张图片，ocr 内容为： -->
-![](https://cdn.nlark.com/yuque/0/2026/png/35053082/1783419449819-213de707-43b6-4302-b84f-1d35ed0297f3.png)
+![](framework.png)
 
 ## 🚩Quick Start
 ### Dependencies
