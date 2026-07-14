@@ -49,12 +49,9 @@ class BorderLoss(nn.Module):
             pred_prob = pred_softmax[0,1]
             pred_boundary = pred_bd * pred_prob
 
-            # 计算GT边界的距离变换
-            # 距离边界越近的值越小，越远越大
             gt_dist = distance_transform_edt(1 - gt_bd.cpu().numpy())
             weight = torch.from_numpy(gt_dist).float().to(pred_boundary.device)
 
-            # 只有在预测为“边界”的地方应用权重惩罚
             loss = pred_boundary * weight
             return loss.mean()
 
@@ -65,11 +62,9 @@ class BorderLoss(nn.Module):
             pred_prob = pred_softmax[0, 1]
             pred_boundary = pred_bd * pred_prob
 
-            # 计算GT边界的距离变换
-            # 距离边界越近的值越小，越远越大
             gt_dist = distance_transform_edt(1 - gt_bd.cpu().numpy())
             weight = torch.from_numpy(gt_dist).float().to(pred_boundary.device)
-            # 只有在预测为“边界”的地方应用权重惩罚
+
             loss = pred_boundary * weight
             return loss.mean()
 
