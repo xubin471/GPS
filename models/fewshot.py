@@ -4,7 +4,6 @@ from torch.nn import functional as F
 import torch
 from .modules._ModuleFactory import ModuleFactory
 from .loss._LossFactory import LossFactory
-from .data_process._DataProcessFactory import DataProcessFactory
 from utils import *
 # import math
 # import cv2
@@ -18,7 +17,6 @@ class FewShot(nn.Module):
         super().__init__()
         self.module_factory = ModuleFactory()
         self.loss_factory = LossFactory()
-        self.data_factory = DataProcessFactory()
         self.device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
         self.scaler = 20
 
@@ -121,42 +119,7 @@ class FewShot(nn.Module):
         bg_sims = F.interpolate(bg_sims.unsqueeze(0),img_size,mode="bilinear").squeeze(0)
         qry_pred_softmax2 = self.module_factory.PSR(sup_msk.unsqueeze(0),qry_sim.detach(), fg_sims,bg_sims)
         # ========================================================================
-
         return qry_pred_softmax2
-    """
-    bg_box = torch.zeros_like(qry_msk).to(self.device)
-    fg_indices = torch.nonzero(qry_msk[0])
-    y_max, y_min , x_max, x_min = fg_indices[:,0].max(),  fg_indices[:,0].min(),  fg_indices[:,1].max(),  fg_indices[:,1].min()
-    bg_box[:,y_min:y_max, x_min:x_max] = 1
-    
-    qry_fts_trans = F.interpolate(qry_fts, img_size, mode="bilinear")
-    sup_fts_trans = F.interpolate(sup_fts, img_size, mode="bilinear")
-    qry_fts_ = qry_fts_trans[:,:,bg_box[0]==1].view(512,-1).permute(1,0)
-    # num_ = len(qry_fts_)
-    # idx = torch.tensor(random.sample(range(num_),num_//3)).to(qry_fts.device)
-    # qry_fts_ = qry_fts_[idx,:]
-    
-    qry_fg = qry_fts_trans[:,:,qry_msk[0]==1].view(512,-1).permute(1,0)    
-    visualize_4_features(qry_fts_,qry_fg, bg_protos,fg_protos)
-    
-    # ===============================
-    
-    # qry_msk_low = (F.interpolate(qry_msk.unsqueeze(0),qry_fts.shape[-2:],mode="bilinear")[0]>0.5).int()
-    # surr_bg_msk = (1 - qry_msk)*bg_box
-    # surr_bg_msk = (F.interpolate(surr_bg_msk.unsqueeze(0),qry_fts.shape[-2:],mode="bilinear")[0]>0.5).int()
-    
-    
-
-    # qry_bg = qry_fts_trans[:,:,qry_msk[0]==0].view(512,-1).permute(1,0)
-    
-    qry_fts_ = qry_fts_trans.view(512,-1).permute(1,0)
-    # sup_fts_ = sup_fts_trans.view(512,-1).permute(1,0)
-    
-    # qry_surr_bg = qry_fts_trans[:,:,surr_bg_msk[0]==1].view(512,-1).permute(1,0)
-    
-    
-    visualize_4_features(qry_fts_,qry_fg, bg_protos,fg_protos)
-    """
 
     def getPred(self, fts, prototype, thresh, img_size, low_sim=False):
         """
