@@ -84,7 +84,16 @@ scipy==1.16.0
 └── deeplabv3_resnet50_coco-cd0a2569.pth
 ```
 
-### Training and Inference.
+### 🔥Training and Inference.
+There are 8 training tasks:
+1. Abdomen CT (train)-> MR(inference)
+2. Abdomen MR (train)-> CT(inference)
+3. Cardiac LGE(train) -> bSSFP(infernce)
+4. Cardiac bSSFP (train) -> LGE(inference)
+5. Prostate NCI (train) -> UCLH(inference)
+6. Prostate UCLH (train) -> NCI (inference)
+7. Abdomen CT (train) -> Chest-X-Ray (inference)
+8. Abdomen CT (train) -> ISIC2018 (inference)
 <font style="color:rgb(31, 35, 40);">Taking CT->MR as an example:</font>
 
 Training：
