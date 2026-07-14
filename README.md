@@ -81,7 +81,7 @@ scipy==1.16.0
 2. <font style="color:rgb(31, 35, 40);">Create a </font> `checkpoint` <font style="color:rgb(31, 35, 40);">directory and place the downloaded model inside it. The directory structure should look like this:</font>
 
 ```python
-\checkpoint
+.\checkpoint
 └── deeplabv3_resnet50_coco-cd0a2569.pth
 ```
 
