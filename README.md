@@ -108,9 +108,7 @@ Inference：
 ```python
 ./scripts/test_ABDOMEN_CT2MR.sh
 ```
-[Optional]:
-You can also use our pre-trained GPS weights in the following link:
-[pre-trained weights](https://drive.google.com/drive/folders/1TyjeYtZxkX5RTEiUAqjul6A-cvWEuxtT?usp=sharing) of GPS.
+
 
 
 
