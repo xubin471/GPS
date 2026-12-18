@@ -84,7 +84,12 @@ scipy==1.16.0
 .\checkpoint
 └── deeplabv3_resnet50_coco-cd0a2569.pth
 ```
-
+3. (optional) You can download our pre-trained models for different tasks:
++ [Abdomen CT] : [Google Driver](https://drive.google.com/drive/folders/1351Hdlk4cxrmQjsdodd9VibbXB17fxnY?usp=sharing)
++ [Abdomen MR] : [Google Driver](https://drive.google.com/drive/folders/1WYGxV_l_H8bKagGxhPgNS9yuCNqetW7z?usp=sharing)
++ [Cardiac LGE] :  [Google Driver](https://drive.google.com/drive/folders/1bz1wzwW09eqWxRtUmjGi3IIuHKnQ5zid?usp=sharing)
++ [Cardiac bssFP] : [Google Driver](https://drive.google.com/drive/folders/1ozqDIvs_WoAftHFE4_QVmZSkVn12YLSi?usp=sharing)
+  
 ### 🔥Training and Inference.
 There are 8 training tasks:
 1. Abdomen CT (train)-> MR(inference)
