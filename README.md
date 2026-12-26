@@ -1,4 +1,4 @@
-# GPS: Geometry-aware and Peripheral-background Synergy for Cross-Domain Few-Shot Medical Image Segmentation
+# [ICLR 2027] GPS: Geometry-aware and Peripheral-background Synergy for Cross-Domain Few-Shot Medical Image Segmentation
 
 🎉Our paper is accepted to ICLR 2027 !!!
 ## 🗒️Abstract
